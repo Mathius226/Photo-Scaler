@@ -1,0 +1,8 @@
+name=Photo Scaler
+description=Measure distances in a raster image using a reference scale.
+version=0.1
+qgis_minimum_version=3.0
+category=Measurement
+icon=icon.png
+author=Tu Nombre
+email=tu.email@example.com
